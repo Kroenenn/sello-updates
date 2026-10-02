@@ -13,7 +13,7 @@ depend on the licensing backend's uptime (a separate, private service; see
 
 ```json
 {
-  "version": "1.0.0",
+  "version": "0.1.0",
   "released_at": "2026-08-30",
   "notes": "Initial release.",
   "download_url": "https://github.com/Kroenenn/sello/releases/latest"
